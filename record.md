@@ -62,3 +62,11 @@ Status Date变为`Oct 27, 2026`，Current Status变为`Under Review`
 
 
 
+### 2026年12月10日
+
+<img src="./images/2026-12-10.png" alt="状态5" style="zoom: 50%;" align='left' />
+
+`2`位审稿人评审完成，Current Status变为`Required Reviews Completed`
+
+------
+
