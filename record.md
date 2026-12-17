@@ -91,6 +91,8 @@ Status Date变为`Oct 27, 2026`，Current Status变为`Under Review`
 
 Status Date变为`Dec 16, 2026`，Current Status变为`Decision in Process`
 
+下午被`reject`
+
 ------
 
 
